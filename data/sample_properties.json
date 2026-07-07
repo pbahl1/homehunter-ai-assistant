@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "city": "San Diego",
+    "price": 765000,
+    "bedrooms": 2,
+    "property_type": "apartment",
+    "school_score": 9,
+    "transit_score": 8
+  },
+  {
+    "id": 2,
+    "city": "Irvine",
+    "price": 790000,
+    "bedrooms": 2,
+    "property_type": "apartment",
+    "school_score": 10,
+    "transit_score": 7
+  },
+  {
+    "id": 3,
+    "city": "Sacramento",
+    "price": 620000,
+    "bedrooms": 2,
+    "property_type": "apartment",
+    "school_score": 8,
+    "transit_score": 6
+  },
+  {
+    "id": 4,
+    "city": "San Jose",
+    "price": 910000,
+    "bedrooms": 2,
+    "property_type": "apartment",
+    "school_score": 9,
+    "transit_score": 9
+  },
+  {
+    "id": 5,
+    "city": "Fremont",
+    "price": 780000,
+    "bedrooms": 2,
+    "property_type": "apartment",
+    "school_score": 9,
+    "transit_score": 8
+  }
+]
