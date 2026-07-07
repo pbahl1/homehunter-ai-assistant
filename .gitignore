@@ -1,0 +1,58 @@
+# Environment variables
+.env
+
+# Python caching
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# macOS system files
+.DS_Store
+
+# Streamlit config
+.streamlit/
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+venv/
+.venv/
+env/
+
+# Secrets
+.env.*
+kaggle.json
+*.pem
+*.key
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Models
+*.ckpt
+*.pth
+*.pt
+
+# Data
+datasets/
+outputs/
+logs/
+keys/
+
+# OS files
+.DS_Store
+
+# Streamlit cache
+.streamlit/
+
+# Models / large files (if any)
+models/
+*.pkl
+*.h5
+
+# Logs
+*.log
